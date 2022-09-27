@@ -58,6 +58,115 @@ Prettier는 모든 원본 스타일을 제거하고 JS를 AST로 구문 분석�
 
 # ESLint, Prettier 적용하기
 
----
+### ESLint 설치
 
-### ESLint 모듈 설치
+```bash
+npm install eslint --save-dev
+```
+
+### eslint-plugin-react-native 설치
+
+```bash
+npm install eslint-plugin-react-native --save-dev
+```
+
+### .eslintrc.json 생성
+
+```json
+{
+    "env": {
+        "browser": true, 
+        "es6": true, 
+        "node": true
+    }, 
+    "extends": [
+        "airbnb",
+        "airbnb/hooks",
+        "eslint:recommended", 
+        "plugin:prettier/recommended", 
+        "plugin:react/recommended", 
+        "prettier",
+        "prettier/react"
+    ], 
+    "parserOptions": { 
+        "ecmaFeatures": { 
+            "jsx": true 
+        },
+        "ecmaVersion": 6,
+        "sourceType": "module"
+    },  
+    "plugins": [
+        "prettier", 
+        "react",
+        "react-native"
+    ], 
+    "rules": { 
+        "prettier/prettier": [ 
+            "error", 
+            {}, 
+            { "usePrettierrc": false } 
+        ]
+    }
+}
+```
+
+### ESLint VS Code extension 설치
+
+![image](https://user-images.githubusercontent.com/44386047/192447534-bf3832e7-5e75-429b-9e42-9b0d0980e74c.png)
+
+### VS Code 설정
+
+settings.json에서 다음 추가하기
+
+```json
+{
+    "editor.codeActionsOnSave": {
+        "source.fixAll.eslint": true
+    }
+}
+```
+
+### Prettier 설치
+
+```bash
+npm install prettier --save-dev
+```
+
+### eslint-config-prettier 설치
+
+eslint와 prettier를 함께 사용하는 경우 불필요하거나 충돌 위험이 있는 eslint 설정을 해제하는 모듈
+
+```bash
+npm install eslint-config-prettier --save-dev
+```
+
+### .prettierrc.json 생성
+
+```json
+{
+    "arrowParens": "always",
+    "bracketSpacing": true,
+    "jsxBracketSameLine": false,
+    "jsxSingleQuote": false,
+    "quoteProps": "as-needed",
+    "singleQuote": true,
+    "semi": true,
+    "printWidth": 100,
+    "useTabs": false,
+    "tabWidth": 2,
+    "trailingComma": "es5"
+}
+```
+
+### Prettier VS Code extension 설치
+
+![image](https://user-images.githubusercontent.com/44386047/192447598-86f13f3f-066e-4d69-9a9e-9c64b6d6d497.png)
+
+### VS Code 설정
+
+```JSON
+{
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true
+}
+```
