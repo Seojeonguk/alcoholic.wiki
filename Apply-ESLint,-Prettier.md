@@ -1,5 +1,3 @@
-# ESLint, Prettier 적용하기
-
 # ESLint와 Prettier는 무엇인가?
 
 ## ESLint
