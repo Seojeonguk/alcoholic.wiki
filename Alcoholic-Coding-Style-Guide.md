@@ -18,9 +18,9 @@ Here, we will list the coding styles to be used in Alcoholic.
 
   1. Direct React Import
 
-  2. Import external libraries (all sorted alphabetically)
+  2. Import libraries or components in project (all sorted alphabetically)
 
-  3. Import libraries from the same project (all sorted alphabetically)
+  3. Import external libraries (all sorted alphabetically)
 
 - Ensure you should order all the imports added in the component/screen file alphabetically and sequentially in the below order.
 
