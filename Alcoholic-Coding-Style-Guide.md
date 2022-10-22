@@ -8,7 +8,7 @@ Here, we will list the coding styles to be used in Alcoholic.
 
 - All the components except global components should be written inside the components folder.
 
-- A style for every page will be managed in a styles folder.
+- The style is managed by the corresponding component.
 
 - The image must be located under the assets folder.
 
