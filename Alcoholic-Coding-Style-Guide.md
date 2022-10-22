@@ -16,7 +16,7 @@ Here, we will list the coding styles to be used in Alcoholic.
 
 - Divide all imports into segments logically and provide one line gap between each segment as it helps during code review.
 
-  1. Direct React Import
+  1. Direct React or React Native Import
 
   2. Import libraries or components in project (all sorted alphabetically)
 
